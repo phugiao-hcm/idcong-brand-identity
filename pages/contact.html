@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liên hệ | Tên Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=Be+Vietnam+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--acc:#6b4226;--hov:#e8751a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;color:#000;font:300 16px/1.7 "Be Vietnam Pro",sans-serif;color-scheme:light}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,header,nav{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;line-height:1.3}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:24px 5.3vw;border-bottom:1px solid #ddd}
+.logo{font-size:1.6rem;font-weight:600}
+nav{display:flex;gap:28px;font-size:1.15rem;font-weight:600}
+nav a:hover,nav a[aria-current]{color:var(--hov)}
+main,footer{padding:56px 5.3vw}
+h1{font-size:clamp(2rem,4vw,3rem);margin-bottom:28px}
+p{margin-bottom:16px;max-width:70ch}
+.ph{display:flex;align-items:flex-end;padding:16px;color:#fff;background:var(--img,none) center/cover,linear-gradient(150deg,#b5aa9d,#6d6157)}
+.wide{min-height:60vh;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.grid .ph{aspect-ratio:4/5}
+.btn,button{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:12px 30px;font:inherit;cursor:pointer;transition:background .25s}
+.btn:hover,button:hover{background:var(--hov)}
+form{display:grid;gap:14px;max-width:520px;margin-top:24px}
+input,textarea{font:inherit;padding:12px;border:1px solid #bbb;width:100%}
+footer{border-top:1px solid #ddd}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:5vw;align-items:stretch}
+.contact iframe{width:100%;height:100%;min-height:420px;border:0}
+@media(max-width:800px){.contact{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="../index.html">Tên Studio</a><nav><a href="about.html">Về chúng tôi</a><a href="projects.html">Dự án</a><a href="service.html">Dịch vụ</a>
+  <a href="contact.html" aria-current="page">Liên hệ</a></nav></header>
+<main>
+<h1>Liên hệ</h1>
+<div class="contact">
+<div>
+<p>Để lại thông tin, chúng tôi sẽ liên hệ lại với bạn.</p>
+<form action="mailto:email@congty.vn" method="post" enctype="text/plain">
+<label>Họ tên<input name="Ho ten" required></label>
+<label>Số điện thoại<input name="Dien thoai" type="tel" required></label>
+<label>Nội dung<textarea name="Noi dung" rows="5"></textarea></label>
+<button>Gửi</button>
+</form>
+</div>
+<!-- Đổi vị trí: thay phần sau "q=" bằng địa chỉ của bạn -->
+<iframe title="Bản đồ vị trí studio" src="https://www.google.com/maps?q=Việt+Nam&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+</div>
+</main>
+<footer>Tên Studio · Địa chỉ của bạn · email@congty.vn · Số điện thoại</footer>
+</body>
+</html>
