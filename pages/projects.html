@@ -5,59 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dự án | ID+</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=Be+Vietnam+Pro:wght@300;400;600&display=swap" rel="stylesheet">
-<style>
-:root{--acc:#6b4226;--hov:#e8751a}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#fff;color:#000;font:300 16px/1.7 "Be Vietnam Pro",sans-serif;color-scheme:light}
-a{color:inherit;text-decoration:none}
-h1,h2,h3,header,nav{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;line-height:1.3}
-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:24px 5.3vw;border-bottom:1px solid #ddd}
-.logo{font-size:1.6rem;font-weight:600}
-nav{display:flex;gap:28px;font-size:1.15rem;font-weight:600}
-nav a:hover,nav a[aria-current]{color:var(--hov)}
-main,footer{padding:56px 5.3vw}
-h1{font-size:clamp(2rem,4vw,3rem);margin-bottom:28px}
-p{margin-bottom:16px;max-width:70ch}
-.ph{display:flex;align-items:flex-end;padding:16px;color:#fff;background:var(--img,none) center/cover,linear-gradient(150deg,#b5aa9d,#6d6157)}
-.wide{min-height:60vh;margin-bottom:32px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
-.grid .ph{aspect-ratio:4/5}
-.btn,button{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:12px 30px;font:inherit;cursor:pointer;transition:background .25s}
-.btn:hover,button:hover{background:var(--hov)}
-form{display:grid;gap:14px;max-width:520px;margin-top:24px}
-input,textarea{font:inherit;padding:12px;border:1px solid #bbb;width:100%}
-footer{border-top:1px solid #ddd}
-aside{position:fixed;inset:0 auto 0 0;width:234px;overflow:auto;padding:52px 54px 24px 24px}
-aside .logo{display:block;text-align:center;color:#2f6657;margin-bottom:56px}
-aside nav{flex-direction:column;align-items:flex-end;gap:4px}
-aside nav .sub{font-weight:400;margin-right:20px}
-aside nav a[aria-current]{background:#2f6657;color:#fff;padding:0 5px}
-aside nav a.on{color:var(--hov)}
-.works{padding:0;margin-left:234px;display:grid;grid-template-columns:repeat(4,1fr)}
-.works .tile{position:relative;aspect-ratio:418/548;padding:0;color:#000}
-.tile[hidden]{display:none}
-.tile span{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;padding:12px;text-align:center;background:#fff;font-family:"Barlow Condensed",sans-serif;opacity:0;transition:opacity .35s}
-.tile b{font-size:1.7rem;text-transform:uppercase;line-height:1.2}
-.tile:hover span,.tile:focus-visible span{opacity:1}
-@media(max-width:1100px){.works{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:900px){aside{width:160px;padding:32px 20px}.works{margin-left:160px}}
-@media(max-width:520px){aside{position:static;width:auto;padding:24px}aside .logo{margin-bottom:16px}aside nav{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:14px}aside nav .sub{margin:0}.works{margin:0}}
-@media(hover:none){.tile span{opacity:1;top:auto;background:rgba(255,255,255,.9);gap:0}.tile b{font-size:1.1rem}}
-</style>
+
+<link rel="stylesheet" href="../assets/css/projects.css">
 </head>
 <body>
-<aside>
-  <a class="logo" href="../index.html">ID+</a><!-- Logo ảnh: <img src="../images/logo-mau.svg" alt="ID+" width="140"> -->
-  <nav>
-    <a href="about.html">Về chúng tôi</a>
-    <a href="projects.html" aria-current="page">Dự án</a>
-    <a class="sub" href="#can-ho">Căn hộ</a>
-    <a class="sub" href="#biet-thu">Biệt thự</a>
-    <a class="sub" href="#nha-pho">Nhà phố</a>
-    <a class="sub" href="#khac">Khác</a>
-    <a href="service.html">Dịch vụ</a>
-  <a href="contact.html">Liên hệ</a></nav>
-</aside>
+<!-- 2. Chỗ đặt menu -->
+<div data-include="../layouts/menu.html" data-current="projects.html"></div>
 <main class="works">
   <a class="tile ph" data-cat="biet-thu" href="project-detail.html" style="--img:url('../images/du-an-1.jpg')"><span><b>Tên dự án 1</b>Năm</span></a>
   <a class="tile ph" data-cat="biet-thu" href="project-detail.html" style="--img:url('../images/du-an-2.jpg')"><span><b>Tên dự án 2</b>Năm</span></a>
@@ -77,5 +30,9 @@ function filter(){
 addEventListener("hashchange",filter);
 filter();
 </script>
+
+
+<!-- 3. Script nạp menu (đặt cuối trang) -->
+<script src="../assets/include.js"></script>
 </body>
 </html>

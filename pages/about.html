@@ -5,57 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Về chúng tôi | ID+</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=Be+Vietnam+Pro:wght@300;400;600&display=swap" rel="stylesheet">
-<style>
-:root{--acc:#6b4226;--hov:#e8751a}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#fff;color:#000;font:300 16px/1.7 "Be Vietnam Pro",sans-serif;color-scheme:light}
-a{color:inherit;text-decoration:none}
-h1,h2,h3,header,nav{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;line-height:1.3}
-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:24px 5.3vw;border-bottom:1px solid #ddd}
-.logo{font-size:1.6rem;font-weight:600}
-nav{display:flex;gap:28px;font-size:1.15rem;font-weight:600}
-nav a:hover,nav a[aria-current]{color:var(--hov)}
-main,footer{padding:56px 5.3vw}
-h1{font-size:clamp(2rem,4vw,3rem);margin-bottom:28px}
-p{margin-bottom:16px;max-width:70ch}
-.ph{display:flex;align-items:flex-end;padding:16px;color:#fff;background:var(--img,none) center/cover,linear-gradient(150deg,#b5aa9d,#6d6157)}
-.wide{min-height:60vh;margin-bottom:32px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
-.grid .ph{aspect-ratio:4/5}
-.btn,button{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:12px 30px;font:inherit;cursor:pointer;transition:background .25s}
-.btn:hover,button:hover{background:var(--hov)}
-form{display:grid;gap:14px;max-width:520px;margin-top:24px}
-input,textarea{font:inherit;padding:12px;border:1px solid #bbb;width:100%}
-footer{border-top:1px solid #ddd}
-main{padding:0}
-main section{padding:64px 5.3vw}
-main p{font-size:.95rem}
-main h2{font-size:1.6rem;margin-bottom:20px}
-.center{text-align:center}
-main .hero{min-height:70vh;padding:40px 5.3vw;position:relative;isolation:isolate}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.6));z-index:-1}
-.hero h1{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:400;margin:0;max-width:22ch}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-bottom:40px}
-.pair .ph{aspect-ratio:3/4}
-.pair .ph+.ph{transform:translateY(40px)}
-.values{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.value{position:relative;isolation:isolate;aspect-ratio:4/5;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px}
-.value::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45);z-index:-1;transition:background .35s}
-.value:hover::before,.value:focus::before{background:rgba(0,0,0,.7)}
-.value h3{font-size:1.5rem}
-.value p{margin:0;max-height:0;opacity:0;overflow:hidden;transition:max-height .45s,opacity .45s,margin .45s}
-.value:hover p,.value:focus p{max-height:12em;opacity:1;margin-top:12px}
-.cluster{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
-.cluster .ph{grid-column:span 2;aspect-ratio:1}
-.cluster .ph:nth-child(-n+2){grid-column:span 3;aspect-ratio:4/3}
-@media(hover:none){.value p{max-height:none;opacity:1;margin-top:12px}}
-@media(max-width:800px){.split,.values{grid-template-columns:1fr}.value{aspect-ratio:4/3}}
-</style>
+<link rel="stylesheet" href="../assets/css/about.css">
+<link rel="stylesheet" href="../assets/css/footer.css">
+
 </head>
 <body>
-<header><a class="logo" href="../index.html">ID+</a><nav><a href="about.html" aria-current="page">Về chúng tôi</a><a href="projects.html">Dự án</a><a href="service.html">Dịch vụ</a>
-  <a href="contact.html">Liên hệ</a></nav></header>
+<!-- 2. Chỗ đặt menu -->
+<div data-include="../layouts/menu.html" data-current="about.html"></div>
 <main>
 <section class="hero ph" style="--img:url('../images/about-hero.jpg')"><h1>Từ bản sắc con người đến bản sắc không gian</h1></section>
 
@@ -86,6 +42,10 @@ main .hero{min-height:70vh;padding:40px 5.3vw;position:relative;isolation:isolat
   <div class="cluster"><div class="ph " style="--img:url('../images/doi-ngu-1.jpg')"></div><div class="ph " style="--img:url('../images/doi-ngu-2.jpg')"></div><div class="ph " style="--img:url('../images/doi-ngu-3.jpg')"></div><div class="ph " style="--img:url('../images/doi-ngu-4.jpg')"></div><div class="ph " style="--img:url('../images/doi-ngu-5.jpg')"></div></div>
 </section>
 </main>
-<footer>ID+ · 256 Thích Quảng Đức, P. Thủ Dầu Một, Tp. Hồ Chí Minh · kientrucxaydung@idcong.vn · 0901 456 522</footer>
+
+<div data-include="../layouts/footer.html" data-current="about.html"></div>
+
+<!-- 3. Script nạp menu (đặt cuối trang) -->
+<script src="../assets/include.js"></script>
 </body>
 </html>

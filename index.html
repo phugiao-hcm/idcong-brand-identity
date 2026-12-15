@@ -28,13 +28,13 @@ header{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-i
 .burger{justify-self:end;margin-top:36px;display:flex;align-items:center;gap:16px;border:0;padding:0;font:600 1.15rem "Barlow Condensed",sans-serif;letter-spacing:.08em}
 .burger span{width:32px;height:28px;border-block:2px solid;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat}
 .detail{position:absolute;right:7vw;bottom:24px;font-size:1.2rem;border-bottom:1px solid}
-#menu{position:fixed;inset:0 auto 0 0;width:240px;background:#fff;color:#111;z-index:5;padding:48px 55px 32px 32px;display:flex;flex-direction:column;align-items:flex-end;gap:5px;font:600 1.15rem "Barlow Condensed",sans-serif;text-transform:uppercase;transform:translateX(-100%);visibility:hidden;transition:transform .35s,visibility .35s}
-#menu.show{transform:none;visibility:visible}
-#menu .logo{align-self:stretch;text-align:center;color:#2f6657;font-size:1.6rem;margin-bottom:45px}
-#menu .logo small{font-size:.7rem}
+#menuHome{position:fixed;inset:0 auto 0 0;width:240px;background:#fff;color:#111;z-index:5;padding:48px 55px 32px 32px;display:flex;flex-direction:column;align-items:flex-end;gap:5px;font:600 1.15rem "Barlow Condensed",sans-serif;text-transform:uppercase;transform:translateX(-100%);visibility:hidden;transition:transform .35s,visibility .35s}
+#menuHome.show{transform:none;visibility:visible}
+#menuHome .logo{align-self:stretch;text-align:center;color:#2f6657;font-size:1.6rem;margin-bottom:45px}
+#menuHome .logo small{font-size:.7rem}
 .burger[aria-expanded="true"] span{border:0;background:linear-gradient(45deg,transparent 47%,currentColor 47% 53%,transparent 53%),linear-gradient(-45deg,transparent 47%,currentColor 47% 53%,transparent 53%)}
 .hero.open .logo{color:#2f6657}
-@media(prefers-reduced-motion:reduce){#menu{transition:none}}
+@media(prefers-reduced-motion:reduce){#menuHome{transition:none}}
 .btn{display:inline-block;border:1px solid currentColor;padding:10px 24px;margin-top:8px}
 .btn:hover{background:var(--acc);color:var(--bg)}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
@@ -85,7 +85,7 @@ footer a{transition:color .25s,background .25s,border-color .25s}
 .pill,.detail{transition:background .25s,border-color .25s,color .25s}
 .hero .pill:hover{background:var(--hov);border-color:var(--hov);color:#fff}
 .detail:hover{color:var(--hov)}
-#menu a:hover{color:var(--hov)}
+#menuHome a:hover{color:var(--hov)}
 #projects{padding-inline:5.3vw 0}
 #projects h2{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:48px}
 .slider{--w:25vw;--gap:1.35vw;--peek:8vw;overflow:hidden;margin-bottom:36px;touch-action:pan-y}
@@ -106,13 +106,10 @@ footer a{transition:color .25s,background .25s,border-color .25s}
   </header>
   <a class="detail" href="pages/project-detail.html">CHI TIẾT DỰ ÁN</a>
 </div>
-<nav id="menu" aria-label="Menu chính">
-  <div class="logo">ID+<small>Kiến tạo bản sắc</small></div><!-- Logo màu: <img src="images/logo-mau.svg" alt="ID+" width="140"> -->
-  <a href="pages/about.html">Về chúng tôi</a>
-  <a href="pages/projects.html">Dự án</a>
-  <a href="pages/service.html">Dịch vụ</a>
-  <a href="pages/contact.html">Liên hệ</a>
-</nav>
+<!-- 2. Chỗ đặt menuHome -->
+<section id="menuHome">
+  <div data-include="layouts/menu.html" data-current="index.html"></div>
+</section>
 
 <section class="about" id="about">
   <div class="ph" style="--img:url('images/info.jpg')"></div>
@@ -210,16 +207,16 @@ function show(d){
 $("prev").onclick=()=>show(-1);
 $("next").onclick=()=>show(1);
 show(0);
-const menu=$("menu"),btn=$("open"),toggle=o=>{
-  menu.classList.toggle("show",o);
+const menuHome=$("menuHome"),btn=$("open"),toggle=o=>{
+  menuHome.classList.toggle("show",o);
   $("top").classList.toggle("open",o);
   btn.setAttribute("aria-expanded",o);
   $("label").textContent=o?"ĐÓNG":"MENU";
 };
-btn.onclick=()=>toggle(!menu.classList.contains("show"));
-menu.querySelectorAll("a").forEach(a=>a.onclick=()=>toggle(false));
+btn.onclick=()=>toggle(!menuHome.classList.contains("show"));
+menuHome.querySelectorAll("a").forEach(a=>a.onclick=()=>toggle(false));
 addEventListener("keydown",e=>e.key==="Escape"&&toggle(false));
-addEventListener("click",e=>menu.contains(e.target)||btn.contains(e.target)||toggle(false));
+addEventListener("click",e=>menuHome.contains(e.target)||btn.contains(e.target)||toggle(false));
 addEventListener("scroll",()=>scrollY>200&&toggle(false));
 const up=()=>$("totop").classList.toggle("on",scrollY>200);
 addEventListener("scroll",up,{passive:true});
@@ -265,5 +262,9 @@ box.onpointerup=e=>{
 };
 box.addEventListener("click",e=>{if(swiped)e.preventDefault();});
 </script>
+
+
+<!-- 3. Script nạp menuHome (đặt cuối trang) -->
+<script src="/assets/include.js"></script>
 </body>
 </html>

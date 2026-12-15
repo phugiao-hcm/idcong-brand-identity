@@ -5,44 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dịch vụ | ID+</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=Be+Vietnam+Pro:wght@300;400;600&display=swap" rel="stylesheet">
-<style>
-:root{--acc:#6b4226;--hov:#e8751a}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#fff;color:#000;font:300 16px/1.7 "Be Vietnam Pro",sans-serif;color-scheme:light}
-a{color:inherit;text-decoration:none}
-h1,h2,h3,header,nav{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;line-height:1.3}
-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:24px 5.3vw;border-bottom:1px solid #ddd}
-.logo{font-size:1.6rem;font-weight:600}
-nav{display:flex;gap:28px;font-size:1.15rem;font-weight:600}
-nav a:hover,nav a[aria-current]{color:var(--hov)}
-main,footer{padding:56px 5.3vw}
-h1{font-size:clamp(2rem,4vw,3rem);margin-bottom:28px}
-p{margin-bottom:16px;max-width:70ch}
-.ph{display:flex;align-items:flex-end;padding:16px;color:#fff;background:var(--img,none) center/cover,linear-gradient(150deg,#b5aa9d,#6d6157)}
-.wide{min-height:60vh;margin-bottom:32px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
-.grid .ph{aspect-ratio:4/5}
-.btn,button{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:12px 30px;font:inherit;cursor:pointer;transition:background .25s}
-.btn:hover,button:hover{background:var(--hov)}
-form{display:grid;gap:14px;max-width:520px;margin-top:24px}
-input,textarea{font:inherit;padding:12px;border:1px solid #bbb;width:100%}
-footer{border-top:1px solid #ddd}
-body{background:#f5f5f7}
-header{background:#fff}
-main{max-width:980px;margin:auto;padding:16px;display:grid;gap:16px}
-.card{display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:18px;overflow:hidden}
-.card .ph{min-height:340px}
-.card:nth-child(even) .ph{order:2}
-.text{align-self:center;padding:36px 44px}
-.text h2{font:600 2rem/1.2 "Be Vietnam Pro",sans-serif;text-transform:none;margin-bottom:12px}
-.text a{color:var(--acc)}
-.text a:hover{color:var(--hov)}
-@media(max-width:700px){.card{grid-template-columns:1fr}.card .ph{min-height:240px}.card:nth-child(even) .ph{order:0}.text{padding:24px}}
-</style>
+
+<link rel="stylesheet" href="../assets/css/service.css">
+<link rel="stylesheet" href="../assets/css/footer.css">
 </head>
 <body>
-<header><a class="logo" href="../index.html">ID+</a><nav><a href="about.html">Về chúng tôi</a><a href="projects.html">Dự án</a><a href="service.html" aria-current="page">Dịch vụ</a>
-  <a href="contact.html">Liên hệ</a></nav></header>
+<!-- 2. Chỗ đặt menu -->
+<div data-include="../layouts/menu.html" data-current="service.html"></div>
 <main>
 <section class="card">
   <div class="ph" style="--img:url('../images/dich-vu-1.jpg')"></div>
@@ -57,6 +26,9 @@ main{max-width:980px;margin:auto;padding:16px;display:grid;gap:16px}
   <div class="text"><h2>Bảo hành và bảo dưỡng</h2><p>Tiếp nhận sự cố, kiểm tra và sửa chữa các hạng mục đã bàn giao theo chính sách bảo hành.</p><a href="contact.html">Gửi yêu cầu ›</a></div>
 </section>
 </main>
-<footer>ID+ · 256 Thích Quảng Đức, P. Thủ Dầu Một, Tp. Hồ Chí Minh · kientrucxaydung@idcong.vn · 0901 456 522</footer>
+<div data-include="../layouts/footer.html" data-current="service.html"></div>
+
+<!-- 3. Script nạp menu (đặt cuối trang) -->
+<script src="../assets/include.js"></script>
 </body>
 </html>

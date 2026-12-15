@@ -5,36 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Liên hệ | ID+</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=Be+Vietnam+Pro:wght@300;400;600&display=swap" rel="stylesheet">
-<style>
-:root{--acc:#6b4226;--hov:#e8751a}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#fff;color:#000;font:300 16px/1.7 "Be Vietnam Pro",sans-serif;color-scheme:light}
-a{color:inherit;text-decoration:none}
-h1,h2,h3,header,nav{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;line-height:1.3}
-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:24px 5.3vw;border-bottom:1px solid #ddd}
-.logo{font-size:1.6rem;font-weight:600}
-nav{display:flex;gap:28px;font-size:1.15rem;font-weight:600}
-nav a:hover,nav a[aria-current]{color:var(--hov)}
-main,footer{padding:56px 5.3vw}
-h1{font-size:clamp(2rem,4vw,3rem);margin-bottom:28px}
-p{margin-bottom:16px;max-width:70ch}
-.ph{display:flex;align-items:flex-end;padding:16px;color:#fff;background:var(--img,none) center/cover,linear-gradient(150deg,#b5aa9d,#6d6157)}
-.wide{min-height:60vh;margin-bottom:32px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
-.grid .ph{aspect-ratio:4/5}
-.btn,button{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:12px 30px;font:inherit;cursor:pointer;transition:background .25s}
-.btn:hover,button:hover{background:var(--hov)}
-form{display:grid;gap:14px;max-width:520px;margin-top:24px}
-input,textarea{font:inherit;padding:12px;border:1px solid #bbb;width:100%}
-footer{border-top:1px solid #ddd}
-.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:5vw;align-items:stretch}
-.contact iframe{width:100%;height:100%;min-height:420px;border:0}
-@media(max-width:800px){.contact{grid-template-columns:1fr}}
-</style>
+
+<link rel="stylesheet" href="../assets/css/contact.css">
+<link rel="stylesheet" href="../assets/css/footer.css">
+
 </head>
 <body>
-<header><a class="logo" href="../index.html">ID+</a><nav><a href="about.html">Về chúng tôi</a><a href="projects.html">Dự án</a><a href="service.html">Dịch vụ</a>
-  <a href="contact.html" aria-current="page">Liên hệ</a></nav></header>
+<!-- 2. Chỗ đặt menu -->
+<div data-include="../layouts/menu.html" data-current="contact.html"></div>
 <main>
 <h1>Liên hệ</h1>
 <div class="contact">
@@ -51,6 +29,10 @@ footer{border-top:1px solid #ddd}
 <iframe title="Bản đồ vị trí studio" src="https://www.google.com/maps?q=Việt+Nam&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
 </div>
 </main>
-<footer>ID+ · 256 Thích Quảng Đức, P. Thủ Dầu Một, Tp. Hồ Chí Minh · kientrucxaydung@idcong.vn · 0901 456 522</footer>
+
+<div data-include="../layouts/footer.html" data-current="contact.html"></div>
+
+<!-- 3. Script nạp menu (đặt cuối trang) -->
+<script src="../assets/include.js"></script>
 </body>
 </html>
