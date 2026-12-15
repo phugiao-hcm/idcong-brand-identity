@@ -96,6 +96,14 @@ footer a{transition:color .25s,background .25s,border-color .25s}
 @media(max-width:760px){.slider{--w:72vw;--gap:12px;--peek:8vw}}
 .btn{border-radius:999px;padding:12px 30px}
 </style>
+
+
+<script src="/assets/config.js"></script>
+<script>
+  document.write(
+    '<base href="' + window.APP_CONFIG.BASE_PATH + '">'
+  );
+</script>
 </head>
 <body>
 <div class="hero ph" id="top" style="--img:url('images/banner.webp')">
