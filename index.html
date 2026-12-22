@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ID+ | Kiến tạo bản sắc</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=Be+Vietnam+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@400&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fff;--ink:#000;--mut:#333;--line:#ddd;--acc:#6b4226;--hov:#e8751a;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -95,6 +95,43 @@ footer a{transition:color .25s,background .25s,border-color .25s}
 .card:hover b,.card:focus-visible b{opacity:1}
 @media(max-width:760px){.slider{--w:72vw;--gap:12px;--peek:8vw}}
 .btn{border-radius:999px;padding:12px 30px}
+
+
+
+/* Nút chuyển công trình */
+.slider{position:relative}
+.nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:48px;height:48px;padding:0;border-radius:50%;background:var(--acc);border:1px solid var(--acc);color:#fff;transition:background .25s,border-color .25s}
+.nav-prev{left:16px}
+.nav-next{right:16px}
+.nav:hover,.nav:focus-visible{background:var(--hov);border-color:var(--hov)}
+
+/* Lớp phủ tối và tên nhà */
+.track .card{position:relative}
+.track .card::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45);opacity:0;transition:opacity .3s}
+.track .card b{position:relative;z-index:1;font-size:1.2rem}
+.track .card:hover::after,.track .card:focus-visible::after{opacity:1}
+@media(hover:none){
+  .track .card b{opacity:1}
+  .track .card::after{opacity:1;background:linear-gradient(transparent 55%,rgba(0,0,0,.6))}
+}
+
+/* Nút CTA */
+:root{--hov:#b85a0d}
+.btn{text-transform:uppercase;font-weight:600;font-size:.9rem;letter-spacing:.06em}
+
+
+
+
+/* Về ID+: hình nhỏ lại */
+.about .ph{width:100%;max-width:420px;justify-self:center}
+@media(min-width:761px){
+  .about{grid-template-columns:minmax(0,420px) minmax(0,560px);justify-content:center}
+}
+
+/* Font theo guideline */
+.about h2{font-family:"Be Vietnam Pro",sans-serif;text-transform:uppercase}
+.about p{font-family:"Montserrat",sans-serif;font-weight:400;font-size:.95rem}
+.about .btn{font-family:"Inter",sans-serif;text-transform:uppercase;font-weight:600}
 </style>
 
 </head>
@@ -113,12 +150,12 @@ footer a{transition:color .25s,background .25s,border-color .25s}
 </section>
 
 <section class="about" id="about">
-  <div class="ph" style="--img:url('images/info.jpg')"></div>
+  <div class="ph" style="--img:url('images/home/ve-chung-toi.png')"></div>
   <div>
     <h2>Về ID+</h2>
     <p>ID+ là đơn vị thiết kế và xây dựng tại Bình Dương, theo đuổi sự hài hòa giữa bản sắc con người, giá trị kiến trúc và chất lượng công trình.</p>
     <p>Bằng sự chuyên tâm trong thiết kế và trách nhiệm trong xây dựng, chúng tôi mong muốn tạo nên những không gian phù hợp với cách mỗi người sống và có giá trị lâu dài theo thời gian.</p>
-    <a class="btn" href="pages/about.html">Xem thêm</a>
+    <a class="btn" href="pages/about.html">XEM THÊM</a>
   </div>
 </section>
 
@@ -126,39 +163,39 @@ footer a{transition:color .25s,background .25s,border-color .25s}
   <h2>Các công trình tiêu biểu</h2>
   <div class="slider">
     <div class="track" id="track">
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/du-an-1.jpg')" draggable="false"><b>Dự án 1</b></a>
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/du-an-2.jpg')" draggable="false"><b>Dự án 2</b></a>
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/du-an-3.jpg')" draggable="false"><b>Dự án 3</b></a>
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/du-an-4.jpg')" draggable="false"><b>Dự án 4</b></a>
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/du-an-5.jpg')" draggable="false"><b>Dự án 5</b></a>
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/du-an-6.jpg')" draggable="false"><b>Dự án 6</b></a>
+      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/m-villa.png')" draggable="false"><b>Dự án M.Villa</b></a>
+      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/nha-mai-ngoi.png')" draggable="false"><b>Dự án Nhà Mái Ngói</b></a>
+      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/phan-rang-villa.png')" draggable="false"><b>Dự án Phan Rang Villa</b></a>
+      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/sculpt-house.png')" draggable="false"><b>Dự án Sculpt House</b></a>
+      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/sunset-sanato-bar.png')" draggable="false"><b>Dự án Sunset Sanato Bar</b></a>
+      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/vung-tau-villa.png')" draggable="false"><b>Dự án Vũng Tàu Villa</b></a>
+      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/lego-coffee.png')" draggable="false"><b>Dự án Lego Coffee</b></a>
     </div>
+    <button class="nav nav-prev" id="sprev" aria-label="Công trình trước">←</button>
+<button class="nav nav-next" id="snext" aria-label="Công trình sau">→</button>
   </div>
-  <a class="btn" href="pages/projects.html">Các dự án khác</a>
-</section>
-
-<section class="awards">
-  <h2>Vinh danh</h2>
-  <ul>
-    <li><b>2027</b><span>Tên giải thưởng, hạng mục, công trình</span></li>
-    <li><b>2026</b><span>Tên giải thưởng, hạng mục, công trình</span></li>
-    <li><b>2025</b><span>Tên giải thưởng, hạng mục, công trình</span></li>
-  </ul>
+  <a class="btn" href="pages/projects.html">CÁC DỰ ÁN KHÁC</a>
 </section>
 
 <section id="process">
-  <h2>Quy trình dịch vụ</h2>
+  <h2>Dịch vụ</h2>
   <div class="process">
-    <div class="ph" id="pimg"></div>
-    <div aria-live="polite">
-      <div class="num" id="num"></div>
-      <h3 id="ptitle"></h3>
-      <ul id="plist"></ul>
-      <button id="prev" aria-label="Bước trước">←</button>
-      <button id="next" aria-label="Bước sau">→</button>
+    <div>
+      <ul>
+        <li>XÂY NHÀ TRỌN GÓI</li>
+      </ul>
+       <ul>
+        <li>THIẾT KẾ KIẾN TRÚC & NỘI THẤT</li>
+      </ul>
+       <ul>
+        <li>THI CÔNG NỘI THẤT</li>
+      </ul>
     </div>
+    <div class="ph" style="--img:url('images/home/dich-vu-1.png')"></div>
   </div>
 </section>
+
+
 
 <footer id="contact">
   <div class="f-grid">
@@ -185,7 +222,6 @@ footer a{transition:color .25s,background .25s,border-color .25s}
       </div>
     </div>
   </div>
-  <div class="f-bottom">© 2026 Công ty Kiến trúc Xây dựng ID+</div>
 </footer>
 <a class="top" id="totop" href="#top" aria-label="Lên đầu trang">↑</a>
 
@@ -198,16 +234,6 @@ const steps=[
 ];
 let i=0;
 const $=id=>document.getElementById(id);
-function show(d){
-  i=(i+d+steps.length)%steps.length;
-  $("num").textContent=(i+1)+" / "+steps.length;
-  $("ptitle").textContent=steps[i][0];
-  $("plist").innerHTML=steps[i][1].map(t=>"<li>"+t+"</li>").join("");
-  $("pimg").style.setProperty("--img",`url('images/buoc-${i+1}.jpg')`);
-}
-$("prev").onclick=()=>show(-1);
-$("next").onclick=()=>show(1);
-show(0);
 const menuHome=$("menuHome"),btn=$("open"),toggle=o=>{
   menuHome.classList.toggle("show",o);
   $("top").classList.toggle("open",o);
@@ -253,8 +279,13 @@ function slide(dir){
 if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
   setInterval(()=>{if(!paused&&!document.hidden)slide(1);},3000);
 }
-box.onmouseenter=()=>paused=true;
-box.onmouseleave=()=>paused=false;
+// box.onmouseenter=()=>paused=true;
+// box.onmouseleave=()=>paused=false;
+box.onpointerenter=e=>{if(e.pointerType==="mouse")paused=true};
+box.onpointerleave=e=>{if(e.pointerType==="mouse")paused=false};
+$("sprev").onclick=()=>slide(-1);
+$("snext").onclick=()=>slide(1);
+
 box.onpointerdown=e=>{startX=e.clientX;swiped=false;};
 box.onpointerup=e=>{
   const d=e.clientX-startX;
@@ -266,6 +297,7 @@ box.addEventListener("click",e=>{if(swiped)e.preventDefault();});
 
 
 <!-- 3. Script nạp menuHome (đặt cuối trang) -->
-<script src="/idcong-brand-identity/assets/include.js"></script>
+<script src="/assets/config.js"></script>
+<script src="/assets/include.js"></script>
 </body>
 </html>
