@@ -7,6 +7,11 @@ document.addEventListener("DOMContentLoaded", async () => {
             const attr = el.tagName === "A" ? "href" : "src";
             el.setAttribute(attr, base + el.dataset.path);
         });
+
+        // Ảnh nền: data-img="images/..." -> --img: url(...)
+        root.querySelectorAll("[data-img]").forEach((el) => {
+            el.style.setProperty("--img", `url("${base}${el.dataset.img}")`);
+        });
     };
 
     // Đánh dấu menu của trang hiện tại
