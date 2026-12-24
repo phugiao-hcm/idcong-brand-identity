@@ -1,0 +1,57 @@
+
+{
+  "common": {
+    "logo": "https://drive.google.com/thumbnail?id=LOGO_ID&sz=w500",
+    "footer": "https://drive.google.com/thumbnail?id=FOOTER_ID&sz=w1600"
+  },
+  "home": {
+    "hero": "https://drive.google.com/thumbnail?id=1Tq59KOghozQu02kJTILdLFdqVgef2hTH&sz=w2000",
+    "about": "https://drive.google.com/thumbnail?id=1l0Xy6RjdTKokCCixAopvbfyU6ARNMEeG&sz=w2000",
+    "projects": {
+      "mvilla": "https://drive.google.com/thumbnail?id=1PjUmL7ls2iOXTDqhuFWTY5TZmTLNm1_N&sz=w1200",
+      "nhaMaiNgoi": "https://drive.google.com/thumbnail?id=1Lt_elQHqOzDmIuIPfnRJ_eAtOK3XhywF&sz=w1200",
+      "phanRangVilla": "https://drive.google.com/thumbnail?id=1fzXMKhimQJkoXXqvv0Vu_Gto_fdh7Ecf&sz=w1200",
+      "sculptHouse": "https://drive.google.com/thumbnail?id=1JNv7jx4KGfz7roXy5O8ytM-ZHZoxxKSS&sz=w1200",
+      "sunsetSanato": "https://drive.google.com/thumbnail?id=1Lda7BzuIDfceX5xq1WS1aB7s1_P8A3gL&sz=w1200",
+      "vungTauVilla": "https://drive.google.com/thumbnail?id=1Lxcv07E7P6-4ZAb4Wv6m3_yujrCRLtg5&sz=w1200",
+      "legoCoffee": "https://drive.google.com/thumbnail?id=13mBDHz_2ZsOef0L525zdewm1G4c1u78k&sz=w1200"
+    },
+    "service": "https://drive.google.com/thumbnail?id=199jtJotSRulB5xBTrv13No-KzV6fEGFt&sz=w2000"
+  },
+
+  "projects": {
+    "mvilla": "https://drive.google.com/thumbnail?id=1PjUmL7ls2iOXTDqhuFWTY5TZmTLNm1_N&sz=w1200",
+    "nhaMaiNgoi": "https://drive.google.com/thumbnail?id=1Lt_elQHqOzDmIuIPfnRJ_eAtOK3XhywF&sz=w1200",
+    "phanRangVilla": "https://drive.google.com/thumbnail?id=1fzXMKhimQJkoXXqvv0Vu_Gto_fdh7Ecf&sz=w1200",
+    "sculptHouse": "https://drive.google.com/thumbnail?id=1JNv7jx4KGfz7roXy5O8ytM-ZHZoxxKSS&sz=w1200",
+    "sunsetSanato": "https://drive.google.com/thumbnail?id=1Lda7BzuIDfceX5xq1WS1aB7s1_P8A3gL&sz=w1200",
+    "vungTauVilla": "https://drive.google.com/thumbnail?id=1Lxcv07E7P6-4ZAb4Wv6m3_yujrCRLtg5&sz=w1200",
+    "legoCoffee": "https://drive.google.com/thumbnail?id=13mBDHz_2ZsOef0L525zdewm1G4c1u78k&sz=w1200"
+  },
+
+  "projectDetail": {
+    "cover": "https://drive.google.com/thumbnail?id=PROJECT_COVER_ID&sz=w2000",
+    "gallery": [
+      "https://drive.google.com/thumbnail?id=PROJECT_1&sz=w1200",
+      "https://drive.google.com/thumbnail?id=PROJECT_2&sz=w1200"
+    ]
+  },
+
+  "about": {
+    "hero": "https://drive.google.com/thumbnail?id=1yu9Y9OEA4teV1X-g6ioirt9eUn5E_lyo&sz=w2000",
+    "identity_1": "https://drive.google.com/thumbnail?id=1YwESqmkL3XzW58hyP-ssvfVo7AZDbOn7&sz=w1200",
+    "identity_2": "https://drive.google.com/thumbnail?id=1U7-okOd6K1e3ULaUHC0r5PsGXvh5AsT2&sz=w1200",
+    "integrity": "https://drive.google.com/thumbnail?id=1KkT52TNc0WSdHZSLW1ljIFvtGP-MPLHl&sz=w1200",
+    "creative": "https://drive.google.com/thumbnail?id=19CJ7IF46pp1JUKxy_-xzCjH2W3FQ2PHX&sz=w1200",
+    "sustainable": "https://drive.google.com/thumbnail?id=1_y-bMhM6VS_rqkhWkn7MntXUCj3qAWnQ&sz=w1200",
+    "team_1": "https://drive.google.com/thumbnail?id=1CqgSPjS_Q0XuwaKXmdVZRC3QIR4NfGHR&sz=w1200",
+    "team_2": "https://drive.google.com/thumbnail?id=1_XDJcPVe3dQAcL4RaySl1HOP28uwvPmv&sz=w1200",
+    "team_3": "https://drive.google.com/thumbnail?id=1377mgBkEvmv8xhYA0nSBFx0izG3bSF_B&sz=w1200",
+    "team_4": "https://drive.google.com/thumbnail?id=1vJCbavqgUXz19Z3DSBUsVOAIaXZuwFiR&sz=w1200",
+    "team_5": "https://drive.google.com/thumbnail?id=1a4rxtSuESJt1gMnBLlO0nCD3NtiP0vPX&sz=w1200"
+  },
+
+  "service": {
+    "hero": "https://drive.google.com/thumbnail?id=1xExu2u2U12M_ZOObEKDaPySVRc25GXeG&sz=w1200"
+  }
+}

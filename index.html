@@ -195,12 +195,12 @@ header {
   border-top: 1px solid var(--line);
   padding: 16px 0;
 }
-.process {
+.service {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 6vw;
 }
-.process .ph {
+.service .ph {
   min-height: 380px;
 }
 .num {
@@ -208,7 +208,7 @@ header {
   font-size: 3rem;
   font-weight: 600;
 }
-.process ul {
+.service ul {
   padding-left: 20px;
   margin: 16px 0 24px;
 }
@@ -339,7 +339,7 @@ footer a {
 }
 @media (max-width: 760px) {
   .about,
-  .process {
+  .service {
     grid-template-columns: 1fr;
   }
   .grid .card {
@@ -607,7 +607,7 @@ footer a {
 
 </head>
 <body>
-<div class="hero ph" id="top" style="--img:url('images/banner.webp')">
+  <div class="hero ph" id="top" data-image="home.hero">
   <header>
     <a class="pill" href="portfolio.pdf">Portfolio <i></i></a>
     <a class="logo" href="#top">ID+<small>Kiến tạo bản sắc</small></a><!-- Logo ảnh: thay chữ bằng <img src="images/logo.svg" alt="ID+" height="100"> -->
@@ -621,7 +621,7 @@ footer a {
 </section>
 
 <section class="about" id="about">
-  <div class="ph" style="--img:url('images/home/ve-chung-toi.png')"></div>
+  <div class="ph" data-image="home.about"></div>
   <div>
     <h2 class="main-title">Về ID+</h2>
     <p class="sub-heading">ID+ là đơn vị thiết kế và xây dựng tại Bình Dương, theo đuổi sự hài hòa giữa bản sắc con người, giá trị kiến trúc và chất lượng công trình.</p>
@@ -634,23 +634,23 @@ footer a {
   <h2 class="main-title">Các công trình tiêu biểu</h2>
   <div class="slider">
     <div class="track" id="track">
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/m-villa.png')" draggable="false"><b>Dự án M.Villa</b></a>
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/nha-mai-ngoi.png')" draggable="false"><b>Dự án Nhà Mái Ngói</b></a>
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/phan-rang-villa.png')" draggable="false"><b>Dự án Phan Rang Villa</b></a>
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/sculpt-house.png')" draggable="false"><b>Dự án Sculpt House</b></a>
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/sunset-sanato-bar.png')" draggable="false"><b>Dự án Sunset Sanato Bar</b></a>
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/vung-tau-villa.png')" draggable="false"><b>Dự án Vũng Tàu Villa</b></a>
-      <a href="pages/project-detail.html" class="card ph" style="--img:url('images/home/lego-coffee.png')" draggable="false"><b>Dự án Lego Coffee</b></a>
+      <a href="pages/project-detail.html" class="card ph" data-image="home.projects.mvilla" draggable="false"><b>Dự án M.Villa</b></a>
+      <a href="pages/project-detail.html" class="card ph" data-image="home.projects.nhaMaiNgoi" draggable="false"><b>Dự án Nhà Mái Ngói</b></a>
+      <a href="pages/project-detail.html" class="card ph" data-image="home.projects.phanRangVilla" draggable="false"><b>Dự án Phan Rang Villa</b></a>
+      <a href="pages/project-detail.html" class="card ph" data-image="home.projects.sculptHouse" draggable="false"><b>Dự án Sculpt House</b></a>
+      <a href="pages/project-detail.html" class="card ph" data-image="home.projects.sunsetSanato" draggable="false"><b>Dự án Sunset Sanato Bar</b></a>
+      <a href="pages/project-detail.html" class="card ph" data-image="home.projects.vungTauVilla" draggable="false"><b>Dự án Vũng Tàu Villa</b></a>
+      <a href="pages/project-detail.html" class="card ph" data-image="home.projects.legoCoffee" draggable="false"><b>Dự án Lego Coffee</b></a>
     </div>
     <button class="nav nav-prev" id="sprev" aria-label="Công trình trước">←</button>
-<button class="nav nav-next" id="snext" aria-label="Công trình sau">→</button>
+    <button class="nav nav-next" id="snext" aria-label="Công trình sau">→</button>
   </div>
   <a class="btn" href="pages/projects.html">CÁC DỰ ÁN KHÁC</a>
 </section>
 
-<section id="process">
+<section id="service">
   <h2 class="main-title">DỊCH VỤ</h2>
-  <div class="process">
+  <div class="service">
     <div>
       <ul>
         <li class="body-text">XÂY NHÀ TRỌN GÓI</li>
@@ -662,7 +662,7 @@ footer a {
         <li class="body-text">THI CÔNG NỘI THẤT</li>
       </ul>
     </div>
-    <div class="ph" style="--img:url('images/home/dich-vu-1.png')"></div>
+    <div class="ph" data-image="home.service"></div>
   </div>
 </section>
 
@@ -770,5 +770,6 @@ box.addEventListener("click",e=>{if(swiped)e.preventDefault();});
 <!-- 3. Script nạp menuHome (đặt cuối trang) -->
 <script src="assets/config.js"></script>
 <script src="assets/include.js"></script>
+<script src="assets/js/image-manager.js"></script>
 </body>
 </html>

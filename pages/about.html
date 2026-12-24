@@ -13,10 +13,13 @@
 <!-- 2. Chỗ đặt menu -->
 <div data-include="../layouts/menu.html" data-current="about.html"></div>
 <main>
-<section class="hero ph" data-img="images/about/banner.png"><h1>Từ bản sắc con người đến bản sắc không gian</h1></section>
+<section class="hero ph" data-image="about.hero"><h1>Từ bản sắc con người đến bản sắc không gian</h1></section>
 
 <section class="split">
-  <div class="pair"><div class="ph" data-img="images/about/ban-sac-1.png"></div><div class="ph" data-img="images/about/ban-sac-2.png"></div></div>
+  <div class="pair">
+    <div class="ph" data-image="about.identity_1"></div>
+    <div class="ph" data-image="about.identity_2"></div>
+  </div>
   <div>
     <h2 class="main-title">Bản sắc ID+</h2>
     <p class="body-text">ID - Identity: Lấy bản sắc con người làm khởi nguồn của kiến trúc. Mỗi không gian là sự biểu đạt của lối sống, cá tính và những giá trị mà gia chủ trân quý.</p>
@@ -28,15 +31,15 @@
 <section>
   <h2 class="center main-title">Giá trị cốt lõi</h2>
   <div class="values">
-    <div class="value ph" tabindex="0" data-img="images/about/chinh-truc.png">
+    <div class="value ph" tabindex="0" data-image="about.integrity">
       <h3 class="main-title">Chính trực</h3>
       <p class="body-text">Chính trực trong tư vấn, minh bạch trong chi phí và trách nhiệm trong thực thi.</p>
     </div>
-    <div class="value ph" tabindex="0" data-img="images/about/sang-tao.png">
+    <div class="value ph" tabindex="0" data-image="about.creative">
       <h3 class="main-title">Sáng tạo</h3>
       <p class="body-text">Sáng tạo trong tư duy thiết kế, giải pháp không gian và trải nghiệm sống.</p>
     </div>
-    <div class="value ph" tabindex="0" data-img="images/about/ben-vung.png">
+    <div class="value ph" tabindex="0" data-image="about.sustainable">
       <h3 class="main-title">Bền vững</h3>
       <p class="body-text">Bền vững trong chất lượng công trình, giá trị sử dụng và mối quan hệ với khách hàng.</p>
     </div>
@@ -48,7 +51,13 @@
     <h2 class="main-title">Đội ngũ</h2>
     <p class="body-text">ID+ là nơi hội tụ những con người mang bản sắc, thế mạnh và góc nhìn khác nhau, cùng gặp gỡ ở một quan điểm làm nghề: chính trực trong hành động, sáng tạo trong tư duy và bền vững trong những giá trị tạo dựng.</p>
   </div>
-  <div class="cluster"><div class="ph" data-img="images/about/doi-ngu-1.jpg"></div><div class="ph" data-img="images/about/doi-ngu-2.jpg"></div><div class="ph" data-img="images/about/doi-ngu-3.jpg"></div><div class="ph" data-img="images/about/doi-ngu-4.jpg"></div><div class="ph" data-img="images/about/doi-ngu-5.jpg"></div></div>
+  <div class="cluster">
+    <div class="ph" data-image="about.team_1"></div>
+    <div class="ph" data-image="about.team_2"></div>
+    <div class="ph" data-image="about.team_3"></div>
+    <div class="ph" data-image="about.team_4"></div>
+    <div class="ph" data-image="about.team_5"></div>
+  </div>
 </section>
 </main>
 
@@ -57,5 +66,6 @@
 <!-- 3. Script nạp menu (đặt cuối trang) -->
 <script src="../assets/config.js"></script>
 <script src="../assets/include.js"></script>
+<script src="../assets/js/image-manager.js"></script>
 </body>
 </html>
