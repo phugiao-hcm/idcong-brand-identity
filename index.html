@@ -195,23 +195,7 @@ header {
   border-top: 1px solid var(--line);
   padding: 16px 0;
 }
-.service {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6vw;
-}
-.service .ph {
-  min-height: 380px;
-}
-.num {
-  color: var(--acc);
-  font-size: 3rem;
-  font-weight: 600;
-}
-.service ul {
-  padding-left: 20px;
-  margin: 16px 0 24px;
-}
+
 button {
   background: none;
   border: 1px solid var(--line);
@@ -338,8 +322,7 @@ footer a {
   visibility: visible;
 }
 @media (max-width: 760px) {
-  .about,
-  .service {
+  .about {
     grid-template-columns: 1fr;
   }
   .grid .card {
@@ -603,6 +586,116 @@ footer a {
   text-transform: uppercase;
   font-weight: 600;
 }
+
+/* Font theo service */
+#service.svc {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); /* chia đôi 50/50 */
+  gap: 0;
+  padding: 0;
+}
+.svc-text {
+  align-self: center;
+  padding: 64px 5vw;
+}
+.svc h2 {
+  font-family: "Be Vietnam Pro", sans-serif;
+  text-transform: uppercase;
+  margin: 0 0 32px;
+}
+.svc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--line, #ddd);
+}
+.svc-list li {
+  border-top: 1px solid var(--line, #ddd);
+}
+.svc-list a {
+  position: relative;
+  display: block;
+  padding: 28px 56px 28px 0;
+  color: inherit;
+  text-decoration: none;
+}
+/* đường nhấn chạy ngang khi rê chuột */
+.svc-list a::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -1px;
+  width: 100%;
+  height: 2px;
+  background: var(--hov, #b85a0d);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+/* mũi tên vẽ bằng CSS */
+.svc-list a::after {
+  content: "";
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  border-top: 2px solid;
+  border-right: 2px solid;
+  transform: translateY(-50%) rotate(45deg);
+  transition: right 0.3s, color 0.3s;
+}
+.svc-list h3 {
+  margin: 0 0 8px;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: clamp(1.2rem, 2vw, 1.7rem);
+  font-weight: 500;
+  line-height: 1.3;
+  transition: color 0.3s;
+}
+.svc-list p {
+  margin: 0;
+  max-width: 46ch;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--mut, #666);
+}
+.svc-list a:hover::before,
+.svc-list a:focus-visible::before {
+  transform: scaleX(1);
+}
+.svc-list a:hover h3,
+.svc-list a:focus-visible h3 {
+  color: var(--hov, #b85a0d);
+}
+.svc-list a:hover::after,
+.svc-list a:focus-visible::after {
+  right: 0;
+  color: var(--hov, #b85a0d);
+}
+.svc-photo {
+  min-height: 640px;
+}
+@media (max-width: 760px) {
+  #service.svc {
+    grid-template-columns: 1fr;
+  }
+  .svc-text {
+    padding: 48px 6vw;
+  }
+  .svc-photo {
+    min-height: 0;
+    aspect-ratio: 4/5;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .svc-list a::before,
+  .svc-list a::after,
+  .svc-list h3 {
+    transition: none;
+  }
+}
 </style>
 
 </head>
@@ -648,24 +741,32 @@ footer a {
   <a class="btn" href="pages/projects.html">CÁC DỰ ÁN KHÁC</a>
 </section>
 
-<section id="service">
-  <h2 class="main-title">DỊCH VỤ</h2>
-  <div class="service">
-    <div>
-      <ul>
-        <li class="body-text">XÂY NHÀ TRỌN GÓI</li>
-      </ul>
-       <ul>
-        <li class="body-text">THIẾT KẾ KIẾN TRÚC & NỘI THẤT</li>
-      </ul>
-       <ul>
-        <li class="body-text">THI CÔNG NỘI THẤT</li>
-      </ul>
-    </div>
-    <div class="ph" data-image="home.service"></div>
+<section id="service" class="svc">
+  <div class="svc-text">
+    <h2 class="main-title">Dịch vụ</h2>
+    <ul class="svc-list">
+      <li>
+        <a href="pages/service.html">
+          <h3>Xây nhà trọn gói</h3>
+          <p>Một đầu mối từ bản vẽ, xin phép đến thi công và bàn giao.</p>
+        </a>
+      </li>
+      <li>
+        <a href="pages/service.html">
+          <h3>Thiết kế kiến trúc &amp; nội thất</h3>
+          <p>Mặt bằng, phối cảnh 3D và hồ sơ kỹ thuật theo cách bạn sống.</p>
+        </a>
+      </li>
+      <li>
+        <a href="pages/service.html">
+          <h3>Thi công nội thất</h3>
+          <p>Sản xuất và lắp đặt bám sát thiết kế, nghiệm thu từng phần.</p>
+        </a>
+      </li>
+    </ul>
   </div>
+  <div class="svc-photo ph" data-image="home.service" role="img" aria-label="Công trình do ID+ thực hiện"></div>
 </section>
-
 
 
 <footer id="contact">
