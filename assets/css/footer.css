@@ -1,5 +1,6 @@
-
 footer {
+  position: relative;
+  margin-left: calc(100% - 100vw); /* tràn sang phần menu */
   background: var(--bg);
   border-top: 1px solid var(--line);
   padding: 64px 6vw 0;
@@ -101,6 +102,12 @@ footer a {
 }
 
 /* Responsive */
+@media (min-width: 992px) {
+  footer {
+    z-index: 1000; /* đè lên menu bên trái, chỉ áp dụng trên desktop */
+  }
+}
+
 @media (max-width: 900px) {
   .f-grid {
     grid-template-columns: 1fr 1fr;
